@@ -48,9 +48,9 @@ const PORTFOLIO = {
   skills: {
     Frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit", "Vue 3", "Tailwind CSS", "Material UI", "Bootstrap 5", "Konva.js", "Three.js"],
     Backend: ["Node.js", "Express.js", "REST APIs", "Socket.io", "Redis / BullMQ queues", "JWT / Auth.js", "OAuth2", "PHP", "Laravel", "Firebase"],
-    "Database & CMS": ["MongoDB", "MySQL", "Sequelize", "WordPress (custom themes)", "WooCommerce"],
+    "Database & CMS": ["MongoDB", "PostgreSQL", "MySQL", "Sequelize", "WordPress (custom themes)", "WooCommerce"],
     "AI & LLMs": ["AI agents", "Function / tool calling", "RAG", "Google Gemini API", "LLM integration", "LLM evals", "Embeddings", "Vector search (MongoDB Atlas)", "Speech-to-text (Whisper)", "Prompt design"],
-    "Integrations & Cloud": ["Stripe", "Plaid", "Shopify", "Etsy", "Printify", "Ecwid", "Google Maps", "AWS (S3, SQS, Cognito, Amplify)", "Docker", "CI/CD", "Vitest", "Git"],
+    "Integrations & Cloud": ["Stripe", "Plaid", "Shopify", "Etsy", "Printify", "Ecwid", "Google Maps", "AWS (S3, SQS, Cognito, Amplify)", "Docker", "CI/CD", "Vitest", "Playwright", "Git"],
   },
 
   services: [
@@ -140,6 +140,21 @@ const PORTFOLIO = {
       links: [
         { label: "Live demo", url: "https://aisle-gamma-ruby.vercel.app/" },
         { label: "Source code", url: "https://github.com/m-usamashoaib/aisle" },
+      ],
+    },
+    {
+      title: "Openhour: Booking That Can't Double-Book",
+      emoji: "🗓️",
+      image: "images/openhour.jpg",
+      category: "Open source",
+      featured: true,
+      problem: "Booking systems double-book when two people click at once, get times wrong across time zones and clock changes, and can leak one business's customers to another.",
+      solution: "Built a multi-tenant booking platform on PostgreSQL: an exclusion constraint that refuses overlapping bookings, row-level security that keeps each business's data apart, a time zone and clock-change aware slot engine, signed links to move or cancel, and calendar feeds.",
+      result: "On the live site, 40 people racing for one time got one booking per staff member and a clear answer for the rest. 131 unit, database and Playwright browser tests, including a slot engine checked against an independent model over 1,500 random schedules.",
+      tech: ["Next.js 16", "TypeScript", "PostgreSQL", "Row-level security", "Playwright", "Neon", "Tailwind CSS"],
+      links: [
+        { label: "Live demo", url: "https://openhour-dusky.vercel.app/" },
+        { label: "Source code", url: "https://github.com/m-usamashoaib/openhour" },
       ],
     },
     {

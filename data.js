@@ -135,7 +135,7 @@ const PORTFOLIO = {
       featured: true,
       problem: "Store chatbots either just answer FAQs or are given free rein over orders and refunds, which no store owner can trust.",
       solution: "Built a support agent on Gemini function calling with nine tools for orders, stock, policies, returns, exchanges, cancellations and human handoff. Write tools only propose a change: the customer confirms it, and the store's rules are re-checked in code before anything runs.",
-      result: "Handles order tracking, size swaps and refunds end to end, refuses what the rules don't allow, keeps other customers' orders private, and passes a 10-scenario eval of what it actually does. Includes a store owner view with transcripts and token usage.",
+      result: "On a demo store it handles order tracking, size swaps, returns and cancellations, and refuses what the rules don't allow. Confirmations are atomic, so double clicks and mid-reply clicks run once. Covered by unit and database race tests plus a 10-scenario eval against the live model.",
       tech: ["Next.js 16", "TypeScript", "Google Gemini", "Function calling", "AI agents", "MongoDB", "Zod"],
       links: [
         { label: "Live demo", url: "https://aisle-gamma-ruby.vercel.app/" },

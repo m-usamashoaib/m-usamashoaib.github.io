@@ -12,6 +12,7 @@ const PORTFOLIO = {
     "React / Next.js Developer",
     "E-commerce Integration Specialist",
     "AI & LLM Integration Developer",
+    "Full-Stack SaaS Developer",
   ],
   tagline:
     "4+ years building scalable web apps for e-commerce, SaaS, fintech and healthcare with Node.js, React, Next.js, MongoDB and TypeScript, plus Stripe, Shopify, Etsy and AI integrations that just work.",
@@ -42,19 +43,20 @@ const PORTFOLIO = {
     "I'm a <strong>Software Engineer at PureLogics</strong> in Lahore, where I've grown from intern to engineer over the past four years. I build full-stack products with the <strong>MERN stack</strong>, from REST APIs and data models to responsive React and Next.js front-ends.",
     "Much of my work is about <strong>connecting systems</strong>: Stripe payments, Shopify checkouts, Etsy and Printify listings, ERP and other third-party APIs. I make them work together securely and reliably, and I've cut API response times by up to <strong>30%</strong> through query and endpoint optimisation.",
     "Lately I've been building <strong>AI features</strong>, from LLM-powered insights to a RAG app that answers questions about a PDF with page citations and a shop assistant agent that handles returns and exchanges with the customer's approval, and <strong>custom WordPress themes</strong> that turn AI-built prototypes into sites clients can edit themselves.",
+    "I care about <strong>getting the hard parts right</strong>. In Openhour, my multi-tenant booking platform on <strong>PostgreSQL</strong>, the database itself rules out double bookings and keeps each business's data separate, and 131 automated tests cover time zones, deposits and people booking at the same moment.",
     "I hold a <strong>BS in Computer Science from GC University Lahore</strong>. My team leads and colleagues describe me as a quick learner, a clear communicator and someone who gets tricky problems solved.",
   ],
 
   skills: {
     Frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit", "Vue 3", "Tailwind CSS", "Material UI", "Bootstrap 5", "Konva.js", "Three.js"],
-    Backend: ["Node.js", "Express.js", "REST APIs", "Socket.io", "Redis / BullMQ queues", "JWT / Auth.js", "OAuth2", "PHP", "Laravel", "Firebase"],
-    "Database & CMS": ["MongoDB", "PostgreSQL", "MySQL", "Sequelize", "WordPress (custom themes)", "WooCommerce"],
+    Backend: ["Node.js", "Express.js", "REST APIs", "Socket.io", "Redis / BullMQ queues", "JWT / Auth.js", "OAuth2", "Multi-tenant apps", "PHP", "Laravel", "Firebase"],
+    "Database & CMS": ["MongoDB", "PostgreSQL", "Row-level security", "MySQL", "Sequelize", "WordPress (custom themes)", "WooCommerce"],
     "AI & LLMs": ["AI agents", "Function / tool calling", "RAG", "Google Gemini API", "LLM integration", "LLM evals", "Embeddings", "Vector search (MongoDB Atlas)", "Speech-to-text (Whisper)", "Prompt design"],
-    "Integrations & Cloud": ["Stripe", "Plaid", "Shopify", "Etsy", "Printify", "Ecwid", "Google Maps", "AWS (S3, SQS, Cognito, Amplify)", "Docker", "CI/CD", "Vitest", "Playwright", "Git"],
+    "Integrations & Cloud": ["Stripe", "Plaid", "Shopify", "Etsy", "Printify", "Ecwid", "Google Maps", "AWS (S3, SQS, Cognito, Amplify)", "Vercel", "Neon", "Docker", "CI/CD", "Vitest", "Playwright", "Git"],
   },
 
   services: [
-    { icon: "🚀", title: "SaaS & full-stack apps", text: "End-to-end MERN / Next.js applications with auth, dashboards, admin panels and subscriptions.", price: "" },
+    { icon: "🚀", title: "SaaS & booking apps", text: "End-to-end MERN / Next.js applications on MongoDB or PostgreSQL: auth, multi-tenant accounts, dashboards, subscriptions and online booking with deposits.", price: "" },
     { icon: "🛒", title: "E-commerce development", text: "Custom Shopify apps, product configurators, checkout flows and storefronts that convert.", price: "" },
     { icon: "🔌", title: "API & third-party integrations", text: "Stripe, Shopify, Etsy, Printify, ERP and OAuth2 integrations built to be secure and reliable.", price: "" },
     { icon: "🤖", title: "AI agents & RAG", text: "Chat over your documents with source citations, and AI assistants that take real actions in your systems (orders, refunds, bookings) with a human approving each one.", price: "" },
@@ -77,6 +79,7 @@ const PORTFOLIO = {
     { q: "How do we work together and how do I pay?", a: "We sign a direct contract that sets out the scope, milestones and payment terms. You can pay by bank transfer, Payoneer or Wise." },
     { q: "Who owns the code?", a: "You do. Once the work is paid for, the code, designs and accounts are yours, in your own repository and hosting." },
     { q: "What happens after launch?", a: "Bugs found in the first 14 days after launch are fixed for free. After that I offer support hourly or on a monthly retainer, whichever suits how often you need changes." },
+    { q: "Can you build online booking for my business?", a: "Yes. You can try one I built: Openhour, in the projects above, has a live demo with services, staff hours, time zones, deposits and calendar feeds. I can build something similar around how your business works, or add booking to a site you already have." },
     { q: "Can you work on an existing codebase?", a: "Yes. A lot of my work is joining existing React and Node.js products, including live client apps I took over after a developer handover: fixing bugs, speeding things up and adding features without a rewrite." },
   ],
 

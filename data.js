@@ -149,9 +149,9 @@ const PORTFOLIO = {
       category: "Open source",
       featured: true,
       problem: "Booking systems double-book when two people click at once, get times wrong across time zones and clock changes, and can leak one business's customers to another.",
-      solution: "Built a multi-tenant booking platform on PostgreSQL: an exclusion constraint that refuses overlapping bookings, row-level security that keeps each business's data apart, a time zone and clock-change aware slot engine, signed links to move or cancel, and calendar feeds.",
-      result: "On the live site, 40 people racing for one time got one booking per staff member and a clear answer for the rest. 131 unit, database and Playwright browser tests, including a slot engine checked against an independent model over 1,500 random schedules.",
-      tech: ["Next.js 16", "TypeScript", "PostgreSQL", "Row-level security", "Playwright", "Neon", "Tailwind CSS"],
+      solution: "Built a multi-tenant booking platform on PostgreSQL: an exclusion constraint that refuses overlapping bookings, row-level security that keeps each business's data apart, a time zone and clock-change aware slot engine, Stripe deposits with automatic refunds, signed links to move or cancel, and calendar feeds.",
+      result: "On the live site, 40 people racing for one time got one booking per staff member and a clear answer for the rest. Deposits are verified with real Stripe test-mode payments, including repeated webhooks and paying after the slot has gone. 131 unit, database and Playwright browser tests, including a slot engine checked against an independent model over 1,500 random schedules.",
+      tech: ["Next.js 16", "TypeScript", "PostgreSQL", "Row-level security", "Stripe", "Playwright", "Neon", "Tailwind CSS"],
       links: [
         { label: "Live demo", url: "https://openhour-dusky.vercel.app/" },
         { label: "Source code", url: "https://github.com/m-usamashoaib/openhour" },
